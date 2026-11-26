@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Management Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        
+        <h1>Event Management Website</h1>
+        <p>Plan, Participate and Enjoy!</p>
+    </header>
+
+    <h2>About Us</h2>
+    <p class="about">
+        Welcome to our Event Management Website.
+        We help students participate in different college events
+        and enjoy their college life.
+    </p>
+
+    <h2>Upcoming Events</h2>
+
+    <div class="events">
+
+        <div class="box">
+            <h3>Cultural Event</h3>
+            <p>Dance, singing and fun activities.</p>
+            <button onclick="chooseEvent('Cultural Event')">Register</button>
+        </div>
+
+        <div class="box">
+            <h3>Technical Event</h3>
+            <p>Quiz, coding and technical competitions.</p>
+            <button onclick="chooseEvent('Technical Event')">Register</button>
+        </div>
+
+        <div class="box">
+            <h3>Sports Event</h3>
+            <p>Games and sports competitions.</p>
+            <button onclick="chooseEvent('Sports Event')">Register</button>
+        </div>
+
+        <div class="box">
+            <h3>Music Event</h3>
+            <p>Music, singing and entertainment.</p>
+            <button onclick="chooseEvent('Music Event')">Register</button>
+        </div>
+
+    </div>
+
+    <h2>Event Registration</h2>
+
+    <form id="myForm">
+
+        <input type="text" id="name" placeholder="Enter Name" required>
+
+        <input type="email" id="email" placeholder="Enter Email" required>
+
+        <select id="event" required>
+            <option value="">Select Event</option>
+            <option>Cultural Event</option>
+            <option>Technical Event</option>
+            <option>Sports Event</option>
+            <option>Music Event</option>
+        </select>
+
+        <input type="date" id="date" required>
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+    <p id="result"></p>
+
+    <h2>Contact Us</h2>
+
+    <p>Email: events@gmail.com</p>
+    <p>Phone: 9876543210</p>
+
+    <footer>
+        <p>Event Management Website</p>
+        <p>© 2026 All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
